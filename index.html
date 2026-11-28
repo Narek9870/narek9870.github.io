@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Персональный сайт-визитка разработчика: стек технологий, избранные проекты и контакты для связи." />
+  <title>Нарек Оганнисян — Fullstack-разработчик</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Интерактивное поле частиц в стиле Antigravity -->
+  <div class="bg-ambient" aria-hidden="true">
+    <canvas id="antigravityCanvas" class="antigravity-canvas"></canvas>
+    <div class="bg-aura"></div>
+  </div>
+
+  <!-- Навигация -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="На главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3L20.5 19.5C20.8 20.1 20.3 20.8 19.6 20.6L12.7 18.1C12.2 17.9 11.8 17.9 11.3 18.1L4.4 20.6C3.7 20.8 3.2 20.1 3.5 19.5L12 3Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">Нарек Оганнисян</span>
+      </a>
+
+      <nav class="nav" id="navMenu" aria-label="Основная навигация">
+        <a href="#about" class="nav-link">Подход</a>
+        <a href="#stack" class="nav-link">Стек</a>
+        <a href="#projects" class="nav-link">Проекты</a>
+        <a href="#contact" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-sm btn-primary">Связаться</a>
+        <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span class="mono">Открыт к новым проектам</span>
+          </div>
+
+          <h1 class="hero-title">
+            Создаю быстрые<br />
+            <span class="text-gradient">веб-продукты</span> и интерфейсы
+          </h1>
+
+          <p class="hero-subtitle">
+            Я — Нарек Оганнисян, Fullstack-разработчик с фокусом на TypeScript, React и Node.js / Go.
+            Проектирую архитектуру, пишу поддерживаемый код и довожу интерфейсы до чистого результата.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              <span>Обсудить задачу</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-glass copy-email-btn" data-email="narek.dev@example.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+              </svg>
+              <span>narek.dev@example.com</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">5+ лет</span>
+              <span class="metric-label">в коммерческой разработке</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">24</span>
+              <span class="metric-label">запущенных продукта</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">UTC+3</span>
+              <span class="metric-label">Москва · удалённо</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка-визитка справа в стиле Antigravity IDE -->
+        <aside class="hero-card reveal" aria-label="Краткая карточка разработчика">
+          <div class="hero-card-topbar">
+            <div class="code-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="topbar-file mono">engineer.config.ts</span>
+            <span class="topbar-status mono">ready</span>
+          </div>
+
+          <div class="profile-head">
+            <div class="avatar">
+              <img src="photo_2024-07-24_18-30-59.jpg" alt="Нарек Оганнисян" />
+            </div>
+            <div>
+              <h2 class="profile-name">Нарек Оганнисян</h2>
+              <p class="profile-role">Senior Fullstack Engineer</p>
+            </div>
+          </div>
+
+          <div class="code-snippet">
+            <pre><code><span class="c-key">const</span> <span class="c-var">engineer</span> = {
+  <span class="c-prop">focus</span>: <span class="c-str">"Web Apps &amp; DX"</span>,
+  <span class="c-prop">stack</span>: [<span class="c-str">"TS"</span>, <span class="c-str">"React"</span>, <span class="c-str">"Go"</span>],
+  <span class="c-prop">quality</span>: <span class="c-num">100</span>,
+  <span class="c-prop">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+          </div>
+
+          <div class="quick-links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <span>GitHub</span>
+              <span class="mono">@narek-ogannisyan ↗</span>
+            </a>
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <span>Telegram</span>
+              <span class="mono">@narek_dev ↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- О себе (Bento) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker mono">01 / Подход</span>
+          <h2 class="section-title">Чем я могу быть полезен</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="surface-card spotlight-card bento-wide reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3>Полный цикл разработки</h3>
+            <p>
+              От проектирования API и базы данных до отзывчивого интерфейса и деплоя в продакшн.
+              Беру ответственность за результат на каждом этапе — без лишней бюрократии.
+            </p>
+          </article>
+
+          <article class="surface-card spotlight-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="m4.93 19.07 2.83-2.83"/><path d="m16.24 7.76 2.83-2.83"/>
+              </svg>
+            </div>
+            <h3>Производительность</h3>
+            <p>
+              Оптимизирую Core Web Vitals, бандлы и запросы к БД, чтобы продукт ощущался мгновенным.
+            </p>
+          </article>
+
+          <article class="surface-card spotlight-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18"/><path d="M9 21V9"/>
+              </svg>
+            </div>
+            <h3>Дизайн-системы и UI</h3>
+            <p>
+              Аккуратная вёрстка, микроинтеракции, доступность (a11y) и предсказуемые UI-компоненты.
+            </p>
+          </article>
+
+          <article class="surface-card spotlight-card bento-wide reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Формат работы</h3>
+            <p>
+              Помогаю стартапам запускать MVP, усиливаю продуктовые команды как Senior-разработчик
+              и провожу технический аудит существующих веб-приложений.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Стек технологий -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker mono">02 / Технологии</span>
+          <h2 class="section-title">Основной стек</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="surface-card spotlight-card stack-card reveal">
+            <div class="stack-header">
+              <h3 class="stack-title mono">Frontend</h3>
+              <span class="stack-count mono">06</span>
+            </div>
+            <div class="tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">HTML5 / CSS3</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Vite</span>
+            </div>
+          </div>
+
+          <div class="surface-card spotlight-card stack-card reveal">
+            <div class="stack-header">
+              <h3 class="stack-title mono">Backend &amp; Data</h3>
+              <span class="stack-count mono">06</span>
+            </div>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Go</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">REST / GraphQL</span>
+              <span class="tag">Prisma</span>
+            </div>
+          </div>
+
+          <div class="surface-card spotlight-card stack-card reveal">
+            <div class="stack-header">
+              <h3 class="stack-title mono">DevOps &amp; QA</h3>
+              <span class="stack-count mono">06</span>
+            </div>
+            <div class="tags">
+              <span class="tag">Docker</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Playwright</span>
+              <span class="tag">Vitest</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Избранные проекты -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker mono">03 / Портфолио</span>
+          <h2 class="section-title">Избранные проекты</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="surface-card spotlight-card project-card reveal">
+            <div class="project-top">
+              <span class="project-type mono">SaaS · 2026</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-arrow" aria-label="Открыть проект PulseBoard">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+            <h3>PulseBoard</h3>
+            <p>
+              Платформа мониторинга сервисов и аналитики инцидентов в реальном времени с кастомными дашбордами и алертами в Telegram.
+            </p>
+            <div class="tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Go</span>
+              <span class="tag">ClickHouse</span>
+            </div>
+          </article>
+
+          <article class="surface-card spotlight-card project-card reveal">
+            <div class="project-top">
+              <span class="project-type mono">Fintech · 2025</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-arrow" aria-label="Открыть проект LedgerFlow">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+            <h3>LedgerFlow</h3>
+            <p>
+              Личный кабинет для управления корпоративными счетами, автоплатежами и выгрузкой отчётности с ролевой моделью доступа.
+            </p>
+            <div class="tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">React</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </article>
+
+          <article class="surface-card spotlight-card project-card reveal">
+            <div class="project-top">
+              <span class="project-type mono">Open Source · 2025</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="project-arrow" aria-label="Открыть проект MinimalUI">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+            <h3>MinimalUI Kit</h3>
+            <p>
+              Лёгкая библиотека доступных UI-компонентов без сторонних зависимостей для внутренних административных панелей.
+            </p>
+            <div class="tags">
+              <span class="tag">CSS</span>
+              <span class="tag">Vanilla JS</span>
+              <span class="tag">A11y</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-wrapper surface-card spotlight-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker mono">04 / Контакты</span>
+            <h2 class="section-title">Давайте поработаем вместе</h2>
+            <p class="contact-desc">
+              Расскажите кратко о задаче, сроках и формате — отвечу в течение рабочего дня.
+            </p>
+
+            <div class="contact-links">
+              <button type="button" class="contact-item copy-email-btn" data-email="narek.dev@example.com">
+                <span class="contact-label mono">Email</span>
+                <span class="contact-val">narek.dev@example.com</span>
+              </button>
+              <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-label mono">Telegram</span>
+                <span class="contact-val">@narek_dev ↗</span>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <span class="contact-label mono">GitHub</span>
+                <span class="contact-val">github.com/narek-ogannisyan ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="nameInput">Имя</label>
+              <input id="nameInput" name="name" type="text" placeholder="Как к вам обращаться" required />
+            </div>
+            <div class="form-group">
+              <label for="replyInput">Email или Telegram</label>
+              <input id="replyInput" name="reply" type="text" placeholder="name@company.com или @username" required />
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Сообщение</label>
+              <textarea id="messageInput" name="message" rows="4" placeholder="Кратко опишите проект или вопрос..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Отправить сообщение</button>
+            <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="yearNow"></span> Нарек Оганнисян. Сайт-визитка.</p>
+      <a href="#top" class="back-top mono">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <!-- Уведомление (Toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
